@@ -633,7 +633,6 @@ const [dashboardStats, setDashboardStats] = useState<DashboardStats>({
           onSubmit={handleFormSubmit}
           onClose={() => setShowForm(false)}
           initialTask={editingTask}
-          categories={taskCategories}
         />
       )}
 

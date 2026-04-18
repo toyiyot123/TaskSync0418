@@ -14,10 +14,9 @@ interface TaskFormProps {
   onSubmit: (task: Partial<Task>) => void;
   onClose: () => void;
   initialTask?: Task;
-  categories: TaskCategory[];
 }
 
-const TaskForm: React.FC<TaskFormProps> = ({ onSubmit, onClose, initialTask, categories }) => {
+const TaskForm: React.FC<TaskFormProps> = ({ onSubmit, onClose, initialTask }) => {
   const categoryOptions = Array.from(
     new Map(
       DEFAULT_CATEGORIES
